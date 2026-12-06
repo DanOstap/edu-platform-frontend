@@ -1,5 +1,7 @@
 # Faculty (`edu-platform-frontend`)
 
+> Note: This frontend was written with AI.
+
 ## Proxy
 
 `vite.config.js` forwards `/api/*` from `http://127.0.0.1:5173` to `http://localhost:5057` (overrideable via `VITE_BACKEND_TARGET`):
